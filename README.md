@@ -2,6 +2,12 @@
 
 <h3 align="center">Full Stack Developer | MERN Stack Developer | AI Enthusiast</h3>
 
+<!-- 👇 Paste it HERE 👇 -->
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;MERN+Stack+Developer;AI+Enthusiast;Always+Learning+New+Technologies;Building+Real-World+Projects" alt="Typing SVG" />
+</p>
+
 <p align="center">
 Passionate about building scalable web applications, AI-powered solutions, and real-world software that solves meaningful problems.
 </p>
