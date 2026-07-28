@@ -99,3 +99,10 @@ Machine learning web application that predicts agricultural crop yield using Pyt
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=mehanathank&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehanathank&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
+---
+
+## 👀 Profile Views
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mehanathank&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
+</p>
