@@ -1,16 +1,19 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Mehanathan K</h1>
 
-<!--
-**mehanathank/mehanathank** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Full Stack Developer | MERN Stack Developer | AI Enthusiast</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+Passionate about building scalable web applications, AI-powered solutions, and real-world software that solves meaningful problems.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+🎓 B.E. Computer Science & Engineering @ Sri Eshwar College of Engineering
+</p>
+
+<p align="center">
+🌱 Currently Learning <strong>Multi-Agent AI • Advanced MERN Stack • Cloud Technologies</strong>
+</p>
+
+<p align="center">
+🚀 Building projects that combine AI, Web Development, and Automation
+</p>
