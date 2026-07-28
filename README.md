@@ -106,3 +106,40 @@ Machine learning web application that predicts agricultural crop yield using Pyt
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=mehanathank&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
 </p>
+---
+
+# 🏆 Achievements
+
+🥈 **2nd Prize** – Project Presentation at **Fiestaa'26**, KPRIET
+
+🏅 **Top 8 Team** – Tex-Research Hackathon, **Yugam'26**
+
+🌍 **Top 106 Team** – Google Developer Groups Solution Challenge
+
+---
+
+# 📜 Certifications
+
+- ☕ Oracle Java Foundation – Java Fundamentals
+- 🗄️ HackerRank – SQL Intermediate & Advanced
+- 💻 CodeChef – Top DBMS Interview Questions
+- 🎓 Simplilearn – Java Basics
+- 🌐 Udemy – Web Development
+- 
+---
+
+# 📫 Connect With Me
+
+<p align="center">
+<a href="mailto:mehanathank06@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="http://www.linkedin.com/in/mehanathan-k-5802622a5">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://mehanathan-k.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+</p>
