@@ -2,14 +2,27 @@
 
 <h3 align="center">Full Stack Developer | MERN Stack Developer | AI Enthusiast</h3>
 
-<!-- 👇 Paste it HERE 👇 -->
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;MERN+Stack+Developer;AI+Enthusiast;Always+Learning+New+Technologies;Building+Real-World+Projects" alt="Typing SVG" />
 </p>
 
 <p align="center">
-Passionate about building scalable web applications, AI-powered solutions, and real-world software that solves meaningful problems.
+  <a href="https://mehanathan-k.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="http://www.linkedin.com/in/mehanathan-k-5802622a5" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:mehanathank06@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/mehanathank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+Passionate about building scalable web applications, AI-powered solutions, and real-world software that solve practical problems.
 </p>
 
 <p align="center">
@@ -22,4 +35,67 @@ Passionate about building scalable web applications, AI-powered solutions, and r
 
 <p align="center">
 🚀 Building projects that combine AI, Web Development, and Automation
+</p>
+
+---
+
+# 💻 Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,js,react,nextjs,nodejs,express,mongodb,mysql,git,github,docker,aws,linux,vscode,postman,figma&perline=8" />
+</p>
+
+---
+
+# 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### 🤖 Multi-Agent AI Smart File Manager
+AI-powered desktop assistant using multiple intelligent agents to classify, organize, and retrieve files efficiently.
+
+**Tech:** Python • AI • Multi-Agent Systems
+
+</td>
+
+<td width="50%">
+
+### 🎓 Digital Gate Pass Management System
+A MERN stack application for managing student gate passes, visitor entries, and approval workflows.
+
+**Tech:** React • Node.js • Express • MongoDB
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 👕 StyleHub – Fashion E-Commerce
+A complete fashion shopping platform with authentication, cart, wishlist, coupons, and admin dashboard.
+
+**Tech:** React • Node.js • MongoDB
+
+</td>
+
+<td width="50%">
+
+### 🌾 FarmYield AI
+Machine learning web application that predicts agricultural crop yield using Python and Streamlit.
+
+**Tech:** Python • Machine Learning • MySQL
+
+</td>
+</tr>
+</table>
+
+---
+
+# 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mehanathank&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehanathank&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
